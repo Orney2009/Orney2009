@@ -22,12 +22,14 @@
 
 ## Featured projects / Projets à la une
 
-| Project | What it is | Stack |
+| Repository | What it is | Stack |
 | :--- | :--- | :--- |
-| [**Abaques BTP**](https://github.com/Orney2009/abaques-btp) | Interactive library of civil-engineering charts with built-in calculation (EC3 buckling, Terzaghi, concrete, timber) | Django DRF · Vue 3 · PostgreSQL |
-| [**RegChat**](https://github.com/Orney2009/regchat-backend) | AI assistant for building regulations in Bénin: cited answers and PDF compliance sheets ([frontend](https://github.com/Orney2009/regchat-frontend)) | FastAPI · RAG · pgvector · Celery |
-| [**ProControl**](https://github.com/Orney2009/AEC_Dashboard) | Construction project-control dashboard (cost, schedule, activities) fed live from Google Sheets | Python · Streamlit · Sheets API |
-| [**Du béton au code**](https://github.com/civildev-229/du-beton-au-code) | Learning path for civil engineers moving into software development (CivilDev Africa) | Python · pedagogy |
+| [**abaques-btp**](https://github.com/Orney2009/abaques-btp) | **Abaques BTP**: interactive library of civil-engineering charts with built-in calculation (EC3 buckling, Terzaghi, concrete, timber) | Django DRF · Vue 3 · PostgreSQL |
+| [**regchat-backend**](https://github.com/Orney2009/regchat-backend) | **RegChat** (API): AI assistant for building regulations in Bénin, with answers citing the exact articles and PDF compliance sheets | FastAPI · RAG · pgvector · Celery |
+| [**regchat-frontend**](https://github.com/Orney2009/regchat-frontend) | **RegChat** (web interface): chat with the assistant, browse the indexed regulatory texts | React 19 · Vite · Tailwind · Supabase Auth |
+| [**AEC_Dashboard**](https://github.com/Orney2009/AEC_Dashboard) | **ProControl**: construction project-control dashboard (cost, schedule, activities) fed live from Google Sheets | Python · Streamlit · Sheets API |
+
+Also / Aussi : [**du-beton-au-code**](https://github.com/civildev-229/du-beton-au-code), a learning path for civil engineers moving into software development (CivilDev Africa) · *parcours pour les ingénieurs civils qui se forment au développement logiciel.*
 
 ## Client work / Missions clients
 
