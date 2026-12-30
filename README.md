@@ -6,6 +6,8 @@
 
 📍 Cotonou, Bénin · 🌍 Available for freelance missions, remote or on site · Disponible pour des missions freelance, à distance ou sur place
 
+🛠️ **Try my free structural calculation tool / Essayez mon outil gratuit de calcul de structures : [RDM facile](https://rdm-facile.pages.dev)**
+
 ---
 
 ## What I can do for you / Ce que je peux faire pour vous
@@ -24,7 +26,7 @@
 
 | Repository | What it is | Stack |
 | :--- | :--- | :--- |
-| [**rdm-facile**](https://github.com/civildev-229/rdm-facile) | **RDM facile**: free section-properties calculator (by shape or coordinates, with holes), mobile and desktop. Showcase, code private | Django DRF · Vue 3 · PostgreSQL |
+| [**rdm-facile**](https://github.com/civildev-229/rdm-facile) | **RDM facile**: free section-properties calculator (by shape or coordinates, with holes), mobile and desktop · ▶ **[Try it live](https://rdm-facile.pages.dev)** · *showcase repo, code private* | Django DRF · Vue 3 · TypeScript · PostgreSQL |
 | [**abaques-btp**](https://github.com/Orney2009/abaques-btp) | **Abaques BTP**: interactive library of civil-engineering charts with built-in calculation (EC3 buckling, Terzaghi, concrete, timber) | Django DRF · Vue 3 · PostgreSQL |
 | [**regchat-backend**](https://github.com/Orney2009/regchat-backend) | **RegChat** (API): AI assistant for building regulations in Bénin, with answers citing the exact articles and PDF compliance sheets | FastAPI · RAG · pgvector · Celery |
 | [**regchat-frontend**](https://github.com/Orney2009/regchat-frontend) | **RegChat** (web interface): chat with the assistant, browse the indexed regulatory texts | React 19 · Vite · Tailwind · Supabase Auth |
